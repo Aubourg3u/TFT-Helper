@@ -1,0 +1,177 @@
+.board-wrapper {
+  --gap: 4px;
+
+  /* Largeur : le banc (9 cases) est l'élément le plus large.
+     Hauteur : plateau (~3.75 × largeur) + banc (1 × largeur) = ~4.75 × largeur. */
+    --hex-w: max(
+      32px,
+      min(
+        calc((100vw - var(--sidebar-w) - var(--traits-w) - 96px) / 9),
+        calc((100vh - 110px) / 4.75)
+      )
+    );
+  --hex-h: calc(var(--hex-w) * 1.1547);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.board {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.hex-row {
+  display: flex;
+  gap: var(--gap);
+}
+
+/* Les rangées se chevauchent verticalement pour que les hexagones s'emboîtent */
+.hex-row + .hex-row {
+  margin-top: calc(var(--hex-h) * -0.25 + var(--gap) * 0.866);
+}
+
+.hex-row.offset {
+  margin-left: calc((var(--hex-w) + var(--gap)) / 2);
+}
+
+.hex {
+  position: relative;
+  width: var(--hex-w);
+  height: var(--hex-h);
+  background: #5b6b82; /* couleur de la bordure */
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  transition: background 0.15s;
+}
+
+.hex::before {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  background: #1c2433; /* intérieur */
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+}
+
+
+.bench {
+  display: flex;
+  gap: var(--gap);
+}
+
+.bench-slot {
+  width: var(--hex-w);
+  height: var(--hex-w);
+  background: #1c2433;
+  border: 2px solid #5b6b82;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+/* À SUPPRIMER : .hex:hover { ... } et .bench-slot:hover { ... } */
+
+.hex:not(.filled):hover,
+.hex.drag-over {
+  background: #c9a227;
+}
+
+.hex.drag-over::before {
+  background: #2a3547;
+}
+
+/* Case occupée : la bordure prend la couleur du coût */
+.hex.filled {
+  background: var(--cost-color);
+}
+
+.bench-slot {
+  position: relative;
+}
+
+.bench-slot:hover,
+.bench-slot.drag-over {
+  border-color: #c9a227;
+}
+
+.bench-slot.filled {
+  border-color: var(--cost-color);
+}
+
+/* Le champion posé */
+.unit {
+  position: absolute;
+  inset: 2px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1c2433;
+  font-weight: bold;
+  cursor: grab;
+  overflow: hidden;
+}
+
+.hex .unit {
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+}
+
+.bench-slot .unit {
+  inset: 0;
+  border-radius: 4px;
+}
+
+.unit:active {
+  cursor: grabbing;
+}
+
+.unit img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+/* Objets portés par une unité */
+.unit-items {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 22%; /* au-dessus de la pointe de l'hexagone */
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  gap: 1px;
+}
+
+.bench-slot .unit-items {
+  bottom: 3px;
+}
+
+.unit-item {
+  width: calc(var(--hex-w) * 0.24);
+  height: calc(var(--hex-w) * 0.24);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #0f1520;
+  border-radius: 3px;
+  background: #0f1520;
+  box-sizing: border-box;
+  overflow: hidden;
+  cursor: grab;
+  font-size: 10px;
+}
+
+.unit-item:hover {
+  border-color: #c9a227;
+}
+
+.unit-item.emblem {
+  border-color: #e879f9;
+}
+
+.unit-item img {
+  pointer-events: none;
+}

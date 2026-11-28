@@ -1,0 +1,677 @@
+{
+  "items": [
+    {
+      "id": "TFT_Item_NeedlesslyLargeRod",
+      "name": "Needlessly Large Rod",
+      "kind": "component"
+    },
+    {
+      "id": "TFT_Item_BFSword",
+      "name": "B.F. Sword",
+      "kind": "component"
+    },
+    {
+      "id": "TFT_Item_SparringGloves",
+      "name": "Sparring Gloves",
+      "kind": "component"
+    },
+    {
+      "id": "TFT_Item_TearOfTheGoddess",
+      "name": "Tear of the Goddess",
+      "kind": "component"
+    },
+    {
+      "id": "TFT_Item_ChainVest",
+      "name": "Chain Vest",
+      "kind": "component"
+    },
+    {
+      "id": "TFT_Item_GiantsBelt",
+      "name": "Giant's Belt",
+      "kind": "component"
+    },
+    {
+      "id": "TFT_Item_Spatula",
+      "name": "Spatula",
+      "kind": "component"
+    },
+    {
+      "id": "TFT_Item_FryingPan",
+      "name": "Frying Pan",
+      "kind": "component"
+    },
+    {
+      "id": "TFT_Item_RecurveBow",
+      "name": "Recurve Bow",
+      "kind": "component"
+    },
+    {
+      "id": "TFT_Item_NegatronCloak",
+      "name": "Negatron Cloak",
+      "kind": "component"
+    },
+    {
+      "id": "TFT_Item_CursedBlade",
+      "name": "tft_item_name_CursedBlade",
+      "kind": "component"
+    },
+    {
+      "id": "TFT_Item_HextechChestguard",
+      "name": "tft_item_name_HextechChestguard",
+      "kind": "component"
+    },
+    {
+      "id": "DA_Component_Spatula",
+      "name": "Spatula",
+      "kind": "component"
+    },
+    {
+      "id": "DA_Component_GiantsBelt",
+      "name": "Giant's Belt",
+      "kind": "component"
+    },
+    {
+      "id": "DA_Component_FryingPan",
+      "name": "Frying Pan",
+      "kind": "component"
+    },
+    {
+      "id": "DA_Component_BFSword",
+      "name": "B.F. Sword",
+      "kind": "component"
+    },
+    {
+      "id": "DA_Component_SparringGloves",
+      "name": "Sparring Gloves",
+      "kind": "component"
+    },
+    {
+      "id": "DA_Component_NegatronCloak",
+      "name": "Negatron Cloak",
+      "kind": "component"
+    },
+    {
+      "id": "DA_Component_TearOfTheGoddess",
+      "name": "Tear Of The Goddess",
+      "kind": "component"
+    },
+    {
+      "id": "DA_Component_ChainVest",
+      "name": "Chain Vest",
+      "kind": "component"
+    },
+    {
+      "id": "DA_Component_NeedlesslyLargeRod",
+      "name": "Needlessly Large Rod",
+      "kind": "component"
+    },
+    {
+      "id": "DA_Component_RecurveBow",
+      "name": "Recurve Bow",
+      "kind": "component"
+    },
+    {
+      "id": "TFT_Item_CorruptedRabadonsDeathcap",
+      "name": "Rabadon's Deathcap",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_NeedlesslyLargeRod",
+        "TFT_Item_NeedlesslyLargeRod"
+      ]
+    },
+    {
+      "id": "TFT_Item_CorruptedInfinityEdge",
+      "name": "Infinity Edge",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_BFSword",
+        "TFT_Item_SparringGloves"
+      ]
+    },
+    {
+      "id": "TFT_Item_FrozenHeart",
+      "name": "Protector's Vow",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_TearOfTheGoddess",
+        "TFT_Item_ChainVest"
+      ]
+    },
+    {
+      "id": "TFT_Item_CorruptedRedemption",
+      "name": "Spirit Visage",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_TearOfTheGoddess",
+        "TFT_Item_GiantsBelt"
+      ]
+    },
+    {
+      "id": "TFT_Item_TacticiansRing",
+      "name": "Tactician's Cape",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_Spatula",
+        "TFT_Item_FryingPan"
+      ]
+    },
+    {
+      "id": "TFT_Item_ThiefsGloves",
+      "name": "Thief's Gloves",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_SparringGloves",
+        "TFT_Item_SparringGloves"
+      ]
+    },
+    {
+      "id": "TFT_Item_CorruptedGuinsoosRageblade",
+      "name": "Guinsoo's Rageblade",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_RecurveBow",
+        "TFT_Item_NeedlesslyLargeRod"
+      ]
+    },
+    {
+      "id": "TFT_Item_IonicSpark",
+      "name": "Ionic Spark",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_NeedlesslyLargeRod",
+        "TFT_Item_NegatronCloak"
+      ]
+    },
+    {
+      "id": "TFT_Item_SteraksGage",
+      "name": "Sterak's Gage",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_BFSword",
+        "TFT_Item_GiantsBelt"
+      ]
+    },
+    {
+      "id": "TFT_Item_DragonsClaw",
+      "name": "Dragon's Claw",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_NegatronCloak",
+        "TFT_Item_NegatronCloak"
+      ]
+    },
+    {
+      "id": "TFT_Item_PowerGauntlet",
+      "name": "Striker's Flail",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_GiantsBelt",
+        "TFT_Item_SparringGloves"
+      ]
+    },
+    {
+      "id": "TFT_Item_CorruptedGargoyleStoneplate",
+      "name": "Gargoyle Stoneplate",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_ChainVest",
+        "TFT_Item_NegatronCloak"
+      ]
+    },
+    {
+      "id": "TFT_Item_BrambleVest",
+      "name": "Bramble Vest",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_ChainVest",
+        "TFT_Item_ChainVest"
+      ]
+    },
+    {
+      "id": "TFT_Item_MadredsBloodrazor",
+      "name": "Giant Slayer",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_BFSword",
+        "TFT_Item_RecurveBow"
+      ]
+    },
+    {
+      "id": "TFT_Item_RedBuff",
+      "name": "Sunfire Cape",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_ChainVest",
+        "TFT_Item_GiantsBelt"
+      ]
+    },
+    {
+      "id": "TFT_Item_CorruptedHandOfJustice",
+      "name": "Hand Of Justice",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_TearOfTheGoddess",
+        "TFT_Item_SparringGloves"
+      ]
+    },
+    {
+      "id": "TFT_Item_CursedBlade",
+      "name": "tft_item_name_CursedBlade",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_CursedBlade",
+        "TFT_Item_CursedBlade"
+      ]
+    },
+    {
+      "id": "TFT_Item_GuardianAngel",
+      "name": "Edge of Night",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_BFSword",
+        "TFT_Item_ChainVest"
+      ]
+    },
+    {
+      "id": "TFT_Item_TitansResolve",
+      "name": "Titan's Resolve",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_ChainVest",
+        "TFT_Item_RecurveBow"
+      ]
+    },
+    {
+      "id": "TFT_Item_RunaansHurricane",
+      "name": "Kraken's Fury",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_NegatronCloak",
+        "TFT_Item_RecurveBow"
+      ]
+    },
+    {
+      "id": "TFT_Item_Bloodthirster",
+      "name": "Bloodthirster",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_BFSword",
+        "TFT_Item_NegatronCloak"
+      ]
+    },
+    {
+      "id": "TFT_Item_ArchangelsStaff",
+      "name": "Archangel's Staff",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_NeedlesslyLargeRod",
+        "TFT_Item_TearOfTheGoddess"
+      ]
+    },
+    {
+      "id": "TFT_Item_HextechChestguard",
+      "name": "tft_item_name_HextechChestguard",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_HextechChestguard",
+        "TFT_Item_HextechChestguard"
+      ]
+    },
+    {
+      "id": "TFT_Item_CorruptedSpearOfShojin",
+      "name": "Spear of Shojin",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_BFSword",
+        "TFT_Item_TearOfTheGoddess"
+      ]
+    },
+    {
+      "id": "TFT_Item_SpectralGauntlet",
+      "name": "Evenshroud",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_NegatronCloak",
+        "TFT_Item_GiantsBelt"
+      ]
+    },
+    {
+      "id": "TFT_Item_Leviathan",
+      "name": "Nashor's Tooth",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_RecurveBow",
+        "TFT_Item_GiantsBelt"
+      ]
+    },
+    {
+      "id": "TFT_Item_Morellonomicon",
+      "name": "Morellonomicon",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_NeedlesslyLargeRod",
+        "TFT_Item_GiantsBelt"
+      ]
+    },
+    {
+      "id": "TFT_Item_RapidFireCannon",
+      "name": "Red Buff",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_RecurveBow",
+        "TFT_Item_RecurveBow"
+      ]
+    },
+    {
+      "id": "TFT_Item_Crownguard",
+      "name": "Crownguard",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_NeedlesslyLargeRod",
+        "TFT_Item_ChainVest"
+      ]
+    },
+    {
+      "id": "TFT_Item_AdaptiveHelm",
+      "name": "Adaptive Helm",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_NegatronCloak",
+        "TFT_Item_TearOfTheGoddess"
+      ]
+    },
+    {
+      "id": "TFT_Item_BlueBuff",
+      "name": "Blue Buff",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_TearOfTheGoddess",
+        "TFT_Item_TearOfTheGoddess"
+      ]
+    },
+    {
+      "id": "TFT_Item_LastWhisper",
+      "name": "Last Whisper",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_RecurveBow",
+        "TFT_Item_SparringGloves"
+      ]
+    },
+    {
+      "id": "TFT_Item_CorruptedJeweledGauntlet",
+      "name": "Jeweled Gauntlet",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_NeedlesslyLargeRod",
+        "TFT_Item_SparringGloves"
+      ]
+    },
+    {
+      "id": "TFT_Item_NightHarvester",
+      "name": "Steadfast Heart",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_ChainVest",
+        "TFT_Item_SparringGloves"
+      ]
+    },
+    {
+      "id": "TFT_Item_ForceOfNature",
+      "name": "Tactician's Crown",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_Spatula",
+        "TFT_Item_Spatula"
+      ]
+    },
+    {
+      "id": "TFT_Item_Quicksilver",
+      "name": "Quicksilver",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_SparringGloves",
+        "TFT_Item_NegatronCloak"
+      ]
+    },
+    {
+      "id": "TFT_Item_CorruptedDeathblade",
+      "name": "Deathblade",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_BFSword",
+        "TFT_Item_BFSword"
+      ]
+    },
+    {
+      "id": "TFT_Item_TacticiansScepter",
+      "name": "Tactician's Shield",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_FryingPan",
+        "TFT_Item_FryingPan"
+      ]
+    },
+    {
+      "id": "TFT_Item_CorruptedWarmogsArmor",
+      "name": "Warmog's Armor",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_GiantsBelt",
+        "TFT_Item_GiantsBelt"
+      ]
+    },
+    {
+      "id": "TFT_Item_StatikkShiv",
+      "name": "Void Staff",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_RecurveBow",
+        "TFT_Item_TearOfTheGoddess"
+      ]
+    },
+    {
+      "id": "TFT_Item_HextechGunblade",
+      "name": "Hextech Gunblade",
+      "kind": "completed",
+      "components": [
+        "TFT_Item_BFSword",
+        "TFT_Item_NeedlesslyLargeRod"
+      ]
+    },
+    {
+      "id": "TFT16_Item_JuggernautEmblemItem",
+      "name": "Juggernaut Emblem",
+      "kind": "emblem",
+      "trait": "Juggernaut",
+      "components": [
+        "TFT_Item_FryingPan",
+        "TFT_Item_NegatronCloak"
+      ]
+    },
+    {
+      "id": "TFT15_Item_DestroyerEmblemItem",
+      "name": "Executioner Emblem",
+      "kind": "emblem",
+      "trait": "Executioner",
+      "components": [
+        "TFT_Item_FryingPan",
+        "TFT_Item_SparringGloves"
+      ]
+    },
+    {
+      "id": "TFT14_Item_SwiftEmblemItem",
+      "name": "Rapidfire Emblem",
+      "kind": "emblem",
+      "trait": "Rapidfire",
+      "components": [
+        "TFT_Item_FryingPan",
+        "TFT_Item_RecurveBow"
+      ]
+    },
+    {
+      "id": "TFT17_Item_ShieldTankEmblemItem",
+      "name": "Vanguard Emblem",
+      "kind": "emblem",
+      "trait": "Vanguard",
+      "components": [
+        "TFT_Item_FryingPan",
+        "TFT_Item_NegatronCloak"
+      ]
+    },
+    {
+      "id": "TFT16_Item_InvokerEmblemItem",
+      "name": "Invoker Emblem",
+      "kind": "emblem",
+      "trait": "Invoker",
+      "components": [
+        "TFT_Item_FryingPan",
+        "TFT_Item_TearOfTheGoddess"
+      ]
+    },
+    {
+      "id": "TFT16_Item_DefenderEmblemItem",
+      "name": "Defender Emblem",
+      "kind": "emblem",
+      "trait": "Defender",
+      "components": [
+        "TFT_Item_FryingPan",
+        "TFT_Item_ChainVest"
+      ]
+    },
+    {
+      "id": "TFT17_Item_HPTankEmblemItem",
+      "name": "Brawler Emblem",
+      "kind": "emblem",
+      "trait": "Brawler",
+      "components": [
+        "TFT_Item_FryingPan",
+        "TFT_Item_GiantsBelt"
+      ]
+    },
+    {
+      "id": "DA_18_EmblemBlackthorn",
+      "name": "Blackthorn Emblem",
+      "kind": "emblem",
+      "trait": "Blackthorn",
+      "components": [
+        "DA_Component_Spatula",
+        "DA_Component_GiantsBelt"
+      ]
+    },
+    {
+      "id": "DA_18_EmblemHunter",
+      "name": "Hunter Emblem",
+      "kind": "emblem",
+      "trait": "Hunter",
+      "components": [
+        "DA_Component_FryingPan",
+        "DA_Component_BFSword"
+      ]
+    },
+    {
+      "id": "DA_18_EmblemPrimal",
+      "name": "Primal Emblem",
+      "kind": "emblem",
+      "trait": "Primal",
+      "components": [
+        "DA_Component_Spatula",
+        "DA_Component_SparringGloves"
+      ]
+    },
+    {
+      "id": "DA_18_EmblemSlayer",
+      "name": "Ravager Emblem",
+      "kind": "emblem",
+      "trait": "Ravager",
+      "components": [
+        "DA_Component_FryingPan",
+        "DA_Component_NegatronCloak"
+      ]
+    },
+    {
+      "id": "DA_18_EmblemFloraFatalis",
+      "name": "Flora Fatalis Emblem",
+      "kind": "emblem",
+      "trait": "Flora Fatalis",
+      "components": []
+    },
+    {
+      "id": "DA_18_EmblemFae",
+      "name": "Fae Emblem",
+      "kind": "emblem",
+      "trait": "Fae",
+      "components": [
+        "DA_Component_Spatula",
+        "DA_Component_BFSword"
+      ]
+    },
+    {
+      "id": "DA_18_EmblemSprykin",
+      "name": "Sprykin Emblem",
+      "kind": "emblem",
+      "trait": "Sprykin",
+      "components": [
+        "DA_Component_Spatula",
+        "DA_Component_NegatronCloak"
+      ]
+    },
+    {
+      "id": "DA_18_EmblemLunar",
+      "name": "Lunar Emblem",
+      "kind": "emblem",
+      "trait": "Lunar",
+      "components": [
+        "DA_Component_Spatula",
+        "DA_Component_TearOfTheGoddess"
+      ]
+    },
+    {
+      "id": "DA_18_EmblemElderwood",
+      "name": "Elderwood Emblem",
+      "kind": "emblem",
+      "trait": "Elderwood",
+      "components": [
+        "DA_Component_Spatula",
+        "DA_Component_ChainVest"
+      ]
+    },
+    {
+      "id": "DA_18_EmblemSpellweaver",
+      "name": "Spellweaver Emblem",
+      "kind": "emblem",
+      "trait": "Spellweaver",
+      "components": [
+        "DA_Component_FryingPan",
+        "DA_Component_NeedlesslyLargeRod"
+      ]
+    },
+    {
+      "id": "DA_18_EmblemCoven",
+      "name": "Coven Emblem",
+      "kind": "emblem",
+      "trait": "Coven",
+      "components": []
+    },
+    {
+      "id": "DA_18_EmblemBlossom",
+      "name": "Blossom Emblem",
+      "kind": "emblem",
+      "trait": "Blossom",
+      "components": [
+        "DA_Component_Spatula",
+        "DA_Component_NeedlesslyLargeRod"
+      ]
+    },
+    {
+      "id": "DA_18_EmblemInferno",
+      "name": "Inferno Emblem",
+      "kind": "emblem",
+      "trait": "Inferno",
+      "components": [
+        "DA_Component_Spatula",
+        "DA_Component_RecurveBow"
+      ]
+    }
+  ]
+}

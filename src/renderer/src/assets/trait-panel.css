@@ -1,0 +1,88 @@
+.trait-panel {
+  width: var(--traits-w);
+  flex-shrink: 0;
+  height: 100vh;
+  box-sizing: border-box;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: #141b29;
+  border-right: 2px solid #2a3547;
+}
+
+.trait-panel h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.trait-subtitle {
+  margin: 0 0 6px;
+  font-size: 12px;
+  color: #9aa4b2;
+}
+
+.trait-scroll {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-right: 4px;
+}
+
+.trait {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px;
+  border-radius: 6px;
+  background: #1c2433;
+  border-left: 3px solid var(--tier-color);
+}
+
+.trait.inactive {
+  opacity: 0.5;
+  background: transparent;
+}
+
+.trait-badge {
+  width: 32px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #0f1520;
+  background: var(--tier-color);
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  flex-shrink: 0;
+}
+
+.trait-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.trait-name {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.trait-breakpoints {
+  font-size: 12px;
+  color: #6b7686;
+}
+
+.trait-breakpoints .reached {
+  color: #e5e7eb;
+  font-weight: 600;
+}
+
+/* Couleurs des paliers */
+.trait { --tier-color: #5b6b82; } /* inactif */
+.trait.tier-1 { --tier-color: #b87333; } /* bronze */
+.trait.tier-2 { --tier-color: #c0c8d4; } /* argent */
+.trait.tier-3 { --tier-color: #f5b301; } /* or */
+.trait.tier-4 { --tier-color: #e879f9; } /* prismatique */

@@ -1,0 +1,42 @@
+.item-section-title {
+  margin: 12px 0 6px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #9aa4b2;
+}
+
+.item-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 44px);
+  gap: 6px;
+}
+
+.item-tile {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #2a3547;
+  border-radius: 6px;
+  background: #1c2433;
+  box-sizing: border-box;
+  overflow: hidden;
+  cursor: grab;
+  font-weight: bold;
+}
+
+.item-tile:hover {
+  border-color: #c9a227;
+}
+
+.item-tile.emblem {
+  border-color: #e879f9;
+}
+
+.item-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
