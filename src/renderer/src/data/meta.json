@@ -1,0 +1,202 @@
+{
+  "_info": "Patch 18.7, Diamond+, source TFT Codex (28 nov 2026). À mettre à jour à chaque patch.",
+  "comps": [
+    {
+      "name": "Elderwood Mama Beak & Hecarim",
+      "tier": "S",
+      "style": "Riftbeast, niveau 7",
+      "core": ["Mama Beak", "Hecarim", "Xayah", "Alistar", "Krug", "Sentinel", "Zyra"],
+      "carry": "Mama Beak",
+      "bonus": 10
+    },
+    {
+      "name": "Executioner Ahri",
+      "tier": "A",
+      "style": "Fast 9, emblème Executioner",
+      "core": ["Ahri", "Ezreal", "Yunara", "Fiddlesticks", "Soraka", "Sett", "Kennen", "Ornn", "Gnar"],
+      "carry": "Ahri",
+      "emblems": ["Executioner"],
+      "needsEmblem": true,
+      "bonus": 9
+    },
+    {
+      "name": "Blossom Master Yi",
+      "tier": "S",
+      "style": "Reroll 3 coûts, niveau 7",
+      "core": ["Master Yi", "Yorick", "Kog'Maw", "Krug", "Vi", "Nidalee", "Sett"],
+      "carry": "Master Yi",
+      "bonus": 9
+    },
+    {
+      "name": "Executioner Draven",
+      "tier": "S",
+      "style": "Fast 9",
+      "core": ["Draven", "Amumu", "Ezreal", "Ivern", "Kennen", "Maokai", "Taric", "Gnar"],
+      "carry": "Draven",
+      "bonus": 10
+    },
+
+    {
+      "name": "Riftbeast Elder Dragon & Draven",
+      "tier": "A",
+      "style": "Fast 9",
+      "core": ["Draven", "Elder Dragon", "Amumu", "Sentinel", "Kennen", "Maokai", "Taric"],
+      "carry": "Draven",
+      "bonus": 7
+    },
+    {
+      "name": "Riftbeast Brambleback",
+      "tier": "A",
+      "style": "Fast 8",
+      "core": ["Brambleback", "Pebbles", "Murkwolf", "Krug", "Sentinel", "Elder Dragon", "Taric"],
+      "carry": "Brambleback",
+      "bonus": 8
+    },
+    {
+      "name": "Vanguard Morgana & Alune",
+      "tier": "A",
+      "style": "Fast 9",
+      "core": ["Alune", "Morgana", "Diana", "Fiddlesticks", "Sentinel"],
+      "carry": "Alune",
+      "bonus": 7
+    },
+    {
+      "name": "Solar Yunara & Sejuani",
+      "tier": "A",
+      "style": "Reroll 1 coût, niveau 6",
+      "core": ["Karma", "Yunara", "Sejuani", "Leona", "Yorick", "Kayle"],
+      "carry": "Karma",
+      "bonus": 8
+    },
+    {
+      "name": "Elderwood Ezreal & Aphelios",
+      "tier": "A",
+      "style": "Fast 9",
+      "core": ["Ezreal", "Aphelios", "Ornn", "Xayah", "Alistar", "Hecarim", "Ivern"],
+      "carry": "Ezreal",
+      "bonus": 7
+    },
+    {
+      "name": "Elderwood Veigar",
+      "tier": "A",
+      "style": "Reroll 1 coût, niveau 6",
+      "core": ["Veigar", "Ornn", "Rek'Sai", "Alistar", "LeBlanc", "Cassiopeia", "Fiddlesticks"],
+      "carry": "Veigar",
+      "bonus": 7
+    },
+    {
+      "name": "Sprykin Teemo & Alistar",
+      "tier": "A",
+      "style": "Reroll 2 coûts, niveau 6",
+      "core": ["Teemo", "Veigar", "Alistar", "LeBlanc", "Kobuko", "Hecarim", "Morgana", "Sentinel"],
+      "carry": "Teemo",
+      "bonus": 8
+    },
+    {
+      "name": "Primal Nidalee & Sivir",
+      "tier": "A",
+      "style": "Fast 8",
+      "core": ["Sivir", "Nidalee", "Rakan", "Shen", "Amumu", "Lillia", "Sentinel"],
+      "carry": "Sivir",
+      "bonus": 7
+    },
+    {
+      "name": "Sprykin Rammus & Azir",
+      "tier": "A",
+      "style": "Reroll 3 coûts, niveau 7",
+      "core": ["Azir", "Rammus", "Veigar", "Fiddlesticks", "Soraka", "Zyra"],
+      "carry": "Azir",
+      "bonus": 7
+    },
+
+    {
+      "name": "Invoker Ahri & Morgana",
+      "tier": "B",
+      "style": "Fast 8",
+      "core": ["Ahri", "Morgana", "Pebbles", "Krug", "Sentinel", "Sett"],
+      "carry": "Ahri",
+      "bonus": 5
+    },
+    {
+      "name": "Executioner Malphite & Soraka",
+      "tier": "B",
+      "style": "Fast 8",
+      "core": ["Malphite", "Soraka", "Azir", "Fiddlesticks", "Zyra", "Kennen"],
+      "carry": "Malphite",
+      "bonus": 5
+    },
+    {
+      "name": "Primal Aphelios & Nidalee",
+      "tier": "B",
+      "style": "Fast 8",
+      "core": ["Aphelios", "Nidalee", "Varus", "Diana", "Kog'Maw", "Vi", "Amumu", "Sentinel"],
+      "carry": "Aphelios",
+      "bonus": 5
+    },
+    {
+      "name": "Blossom Ahri & Zyra",
+      "tier": "B",
+      "style": "Fast 8",
+      "core": ["Ahri", "Zyra", "Rakan", "Yorick", "Fiddlesticks", "Lillia", "Sett"],
+      "carry": "Ahri",
+      "bonus": 5
+    },
+    {
+      "name": "Juggernaut Zyra",
+      "tier": "B",
+      "style": "Fast 8",
+      "core": ["Zyra", "Rakan", "Yorick", "Scuttlecrab", "Vi", "Amumu", "Maokai"],
+      "carry": "Zyra",
+      "bonus": 5
+    },
+    {
+      "name": "Fae Tristana",
+      "tier": "B",
+      "style": "Reroll 3 coûts, niveau 8",
+      "core": ["Tristana", "Rakan", "Rammus", "Vi", "Lillia", "Sivir"],
+      "carry": "Tristana",
+      "bonus": 5
+    },
+    {
+      "name": "Primal Sivir & Ashe",
+      "tier": "B",
+      "style": "Fast 9",
+      "core": ["Ashe", "Sivir", "Vi", "Amumu", "Maokai", "Ivern", "Taric"],
+      "carry": "Ashe",
+      "bonus": 5
+    },
+    {
+      "name": "Blossom Ahri & Sett",
+      "tier": "B",
+      "style": "Fast 9",
+      "core": ["Ahri", "Sett", "Karma", "Yorick", "Ashe", "Yunara"],
+      "carry": "Ahri",
+      "bonus": 5
+    },
+    {
+      "name": "Defender Cassiopeia & Fiddlesticks",
+      "tier": "B",
+      "style": "Reroll 3 coûts, niveau 7",
+      "core": ["Cassiopeia", "Fiddlesticks", "Shen", "Rammus", "Lillia", "Leona"],
+      "carry": "Cassiopeia",
+      "bonus": 5
+    },
+
+    {
+      "name": "Solar Xayah & Kayle",
+      "tier": "C",
+      "style": "Reroll 1 coût, niveau 6",
+      "core": ["Xayah", "Kayle", "Leona", "Rakan", "Sejuani"],
+      "carry": "Xayah",
+      "bonus": 3
+    },
+    {
+      "name": "Solar Akali & Camille",
+      "tier": "C",
+      "style": "Reroll 1 coût, niveau 5",
+      "core": ["Akali", "Camille", "Leona", "Ornn", "Varus", "Kayle", "Sejuani"],
+      "carry": "Akali",
+      "bonus": 3
+    }
+  ]
+}

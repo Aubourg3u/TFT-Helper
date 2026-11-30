@@ -8,6 +8,7 @@ import type { DragPayload } from './lib/dnd'
 import { addItemToUnit, items } from './lib/items'
 import type { Suggestion } from './lib/suggest'
 import type { PlacedUnit } from './lib/types'
+import { layoutTeam } from './lib/layout'
 
 const emblemItemByTrait = new Map(
   items.filter((i) => i.kind === 'emblem' && i.trait).map((i) => [i.trait as string, i.id])
@@ -103,23 +104,26 @@ function App(): React.JSX.Element {
     })
   }
 
-  // Remplace le plateau par la composition suggérée
+  // Remplace le plateau par la composition suggérée, déjà placée et équipée
   const handleApplySuggestion = (suggestion: Suggestion): void => {
+    // Emblèmes à équiper : champion -> liste d'objets
     const itemsByChampion = new Map<string, string[]>()
     for (const holder of suggestion.emblemHolders) {
       const itemId = emblemItemByTrait.get(holder.trait)
       if (!itemId) continue
-      itemsByChampion.set(holder.championId, [...(itemsByChampion.get(holder.championId) ?? []), itemId])
+      itemsByChampion.set(holder.championId, [
+        ...(itemsByChampion.get(holder.championId) ?? []),
+        itemId
+      ])
     }
 
-    // Champions les moins chers en premier : ils remplissent la rangée du haut (ligne de front)
+    // Position de chaque champion sur le plateau
+    const layout = layoutTeam(suggestion.champions)
+
     const next: Record<string, PlacedUnit> = {}
-    suggestion.champions.forEach((champion, i) => {
-      next[`board-${Math.floor(i / 7)}-${i % 7}`] = {
-        championId: champion.id,
-        items: itemsByChampion.get(champion.id) ?? []
-      }
-    })
+    for (const [slot, championId] of Object.entries(layout)) {
+      next[slot] = { championId, items: itemsByChampion.get(championId) ?? [] }
+    }
     setPlacements(next)
   }
 

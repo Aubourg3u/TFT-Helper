@@ -8,7 +8,8 @@
         "Inferno",
         "Adaptor",
         "Ravager"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_18_Camille",
@@ -17,7 +18,8 @@
       "traits": [
         "Coven",
         "Ravager"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_Cinderling18",
@@ -26,7 +28,8 @@
       "traits": [
         "Riftbeast",
         "Hunter"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_Karma18",
@@ -35,7 +38,8 @@
       "traits": [
         "Blossom",
         "Spellweaver"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Kobuko",
@@ -44,7 +48,8 @@
       "traits": [
         "Sprykin",
         "Brawler"
-      ]
+      ],
+      "role": "tank"
     },
     {
       "id": "DA_18_Leona",
@@ -53,7 +58,8 @@
       "traits": [
         "Solar",
         "Defender"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_18_Ornn",
@@ -62,7 +68,8 @@
       "traits": [
         "Elderwood",
         "Defender"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_18_Sentry",
@@ -71,7 +78,8 @@
       "traits": [
         "Riftbeast",
         "Invoker"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Rakan",
@@ -81,7 +89,8 @@
         "Fae",
         "Juggernaut",
         "Vanguard"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_18_RekSai",
@@ -90,7 +99,8 @@
       "traits": [
         "Blackthorn",
         "Brawler"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_18_Varus",
@@ -99,7 +109,8 @@
       "traits": [
         "Inferno",
         "Rapidfire"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Veigar",
@@ -109,7 +120,8 @@
         "Blackthorn",
         "Sprykin",
         "Spellweaver"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Xayah",
@@ -119,7 +131,8 @@
         "Elderwood",
         "Fae",
         "Rapidfire"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Yorick",
@@ -129,7 +142,8 @@
         "Blossom",
         "Juggernaut",
         "Summoner"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_18_Alistar",
@@ -138,7 +152,8 @@
       "traits": [
         "Elderwood",
         "Brawler"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_18_Caitlyn",
@@ -147,7 +162,8 @@
       "traits": [
         "Coven",
         "Hunter"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Elise",
@@ -156,7 +172,8 @@
       "traits": [
         "Coven",
         "Vanguard"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_Gromp18_AP",
@@ -165,7 +182,8 @@
       "traits": [
         "Riftbeast",
         "Adaptor"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Kayle",
@@ -174,7 +192,8 @@
       "traits": [
         "Solar",
         "Rapidfire"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_LeBlanc",
@@ -183,7 +202,8 @@
       "traits": [
         "Elderwood",
         "Spellweaver"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_Murkwolf18",
@@ -192,7 +212,8 @@
       "traits": [
         "Riftbeast",
         "Ravager"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_Scuttlecrab18",
@@ -201,7 +222,8 @@
       "traits": [
         "Riftbeast",
         "Juggernaut"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_18_Sejuani",
@@ -210,7 +232,8 @@
       "traits": [
         "Solar",
         "Juggernaut"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_18_Shen",
@@ -219,7 +242,8 @@
       "traits": [
         "Inferno",
         "Defender"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_18_Teemo",
@@ -228,7 +252,8 @@
       "traits": [
         "Sprykin",
         "Invoker"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Warwick",
@@ -237,7 +262,8 @@
       "traits": [
         "Blackthorn",
         "Ravager"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_18_Yunara",
@@ -246,7 +272,8 @@
       "traits": [
         "Blossom",
         "Executioner"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Azir",
@@ -256,7 +283,8 @@
         "Blackthorn",
         "Executioner",
         "Summoner"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Cassiopeia",
@@ -265,7 +293,8 @@
       "traits": [
         "Coven",
         "Spellweaver"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Diana",
@@ -275,7 +304,8 @@
         "Lunar",
         "Ravager",
         "Vanguard"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_Fiddlesticks18",
@@ -285,7 +315,8 @@
         "Flora Fatalis",
         "Defender",
         "Spellweaver"
-      ]
+      ],
+      "role": "tank"
     },
     {
       "id": "DA_18_Hecarim",
@@ -294,7 +325,8 @@
       "traits": [
         "Elderwood",
         "Vanguard"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_18_KhaZix",
@@ -302,7 +334,8 @@
       "cost": 3,
       "traits": [
         "Rival"
-      ]
+      ],
+      "role": "tank"
     },
     {
       "id": "DA_KogMaw18_AD",
@@ -312,7 +345,8 @@
         "Caustic",
         "Adaptor",
         "Invoker"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_Krug18",
@@ -321,7 +355,8 @@
       "traits": [
         "Riftbeast",
         "Brawler"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_CrimsonRaptor18",
@@ -331,7 +366,8 @@
         "Riftbeast",
         "Summoner",
         "Rapidfire"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_MasterYi_AD",
@@ -340,7 +376,8 @@
       "traits": [
         "Blossom",
         "Adaptor"
-      ]
+      ],
+      "role": "tank"
     },
     {
       "id": "DA_18_Rammus",
@@ -349,7 +386,8 @@
       "traits": [
         "Sprykin",
         "Defender"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_18_Rengar",
@@ -357,7 +395,8 @@
       "cost": 3,
       "traits": [
         "Rival"
-      ]
+      ],
+      "role": "tank"
     },
     {
       "id": "DA_18_Tristana",
@@ -367,7 +406,8 @@
         "Fae",
         "Sprykin",
         "Hunter"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_Vi18",
@@ -376,7 +416,8 @@
       "traits": [
         "Primal",
         "Juggernaut"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_18_Ahri",
@@ -385,7 +426,8 @@
       "traits": [
         "Blossom",
         "Spellweaver"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_Amumu18",
@@ -394,7 +436,8 @@
       "traits": [
         "Inferno",
         "Juggernaut"
-      ]
+      ],
+      "role": "tank"
     },
     {
       "id": "DA_18_Aphelios",
@@ -403,7 +446,8 @@
       "traits": [
         "Lunar",
         "Rapidfire"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_Brambleback18",
@@ -412,7 +456,8 @@
       "traits": [
         "Riftbeast",
         "Ravager"
-      ]
+      ],
+      "role": "tank"
     },
     {
       "id": "DA_18_Ezreal",
@@ -421,7 +466,8 @@
       "traits": [
         "Elderwood",
         "Executioner"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Lillia",
@@ -430,7 +476,8 @@
       "traits": [
         "Fae",
         "Defender"
-      ]
+      ],
+      "role": "tank"
     },
     {
       "id": "DA_18_Malphite",
@@ -439,7 +486,8 @@
       "traits": [
         "Blackthorn",
         "Monolith"
-      ]
+      ],
+      "role": "tank"
     },
     {
       "id": "DA_18_Morgana",
@@ -448,7 +496,8 @@
       "traits": [
         "Coven",
         "Invoker"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_Nidalee18_AP",
@@ -457,7 +506,8 @@
       "traits": [
         "Primal",
         "Adaptor"
-      ]
+      ],
+      "role": "fighter"
     },
     {
       "id": "DA_Sentinel18",
@@ -467,7 +517,8 @@
         "Riftbeast",
         "Vanguard",
         "Invoker"
-      ]
+      ],
+      "role": "tank"
     },
     {
       "id": "DA_18_Sett",
@@ -476,7 +527,8 @@
       "traits": [
         "Blossom",
         "Brawler"
-      ]
+      ],
+      "role": "tank"
     },
     {
       "id": "DA_18_Sivir",
@@ -485,7 +537,8 @@
       "traits": [
         "Primal",
         "Hunter"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Soraka",
@@ -494,7 +547,8 @@
       "traits": [
         "Flora Fatalis",
         "Executioner"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Zyra",
@@ -503,7 +557,8 @@
       "traits": [
         "Thornmaiden",
         "Summoner"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Alune",
@@ -513,7 +568,8 @@
         "Attuned",
         "Lunar",
         "Spellweaver"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Ashe",
@@ -522,7 +578,8 @@
       "traits": [
         "Blossom",
         "Hunter"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_Draven18",
@@ -530,7 +587,8 @@
       "cost": 5,
       "traits": [
         "Bounty Seeker"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_ElderDragon",
@@ -539,7 +597,8 @@
       "traits": [
         "Apex Predator",
         "Riftbeast"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_GnarSmall",
@@ -549,7 +608,8 @@
         "Elderwood",
         "Sprykin",
         "Brawler"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Ivern",
@@ -557,7 +617,8 @@
       "cost": 5,
       "traits": [
         "Greenfather"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Kennen",
@@ -566,7 +627,8 @@
       "traits": [
         "Inferno",
         "Executioner"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_Lux18_Base",
@@ -574,7 +636,8 @@
       "cost": 5,
       "traits": [
         "Avatar"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_Lux18_Blackthorn",
@@ -583,7 +646,8 @@
       "traits": [
         "Blackthorn",
         "Avatar"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_Lux18_Blossom",
@@ -592,7 +656,8 @@
       "traits": [
         "Blossom",
         "Avatar"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Lux_Coven",
@@ -601,7 +666,8 @@
       "traits": [
         "Coven",
         "Avatar"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Lux_Elderwood",
@@ -610,7 +676,8 @@
       "traits": [
         "Elderwood",
         "Avatar"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Lux_Fae",
@@ -619,7 +686,8 @@
       "traits": [
         "Fae",
         "Avatar"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Lux_Inferno",
@@ -628,7 +696,8 @@
       "traits": [
         "Inferno",
         "Avatar"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Lux_Moonbeam",
@@ -637,7 +706,8 @@
       "traits": [
         "Lunar",
         "Avatar"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Lux_Primal",
@@ -646,7 +716,8 @@
       "traits": [
         "Primal",
         "Avatar"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Lux_Sunbeam",
@@ -655,7 +726,8 @@
       "traits": [
         "Solar",
         "Avatar"
-      ]
+      ],
+      "role": "ranged"
     },
     {
       "id": "DA_18_Maokai",
@@ -664,7 +736,8 @@
       "traits": [
         "Old Growth",
         "Juggernaut"
-      ]
+      ],
+      "role": "tank"
     },
     {
       "id": "DA_Taric18",
@@ -673,7 +746,8 @@
       "traits": [
         "Emerald Aspect",
         "Vanguard"
-      ]
+      ],
+      "role": "tank"
     }
   ],
   "traits": [

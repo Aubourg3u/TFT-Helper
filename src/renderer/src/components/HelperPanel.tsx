@@ -3,6 +3,7 @@ import '../assets/champion-list.css'
 import '../assets/helper-panel.css'
 import { data, iconFor } from '../lib/champions'
 import { itemIconFor, items } from '../lib/items'
+import { ROLE_LABEL } from '../lib/roles'
 import { suggest, type Suggestion } from '../lib/suggest'
 
 const emblems = items.filter((i) => i.kind === 'emblem' && i.trait)
@@ -171,7 +172,11 @@ function HelperPanel({ lockedIds, onApply }: HelperPanelProps): React.JSX.Elemen
                   const icon = iconFor(c.id)
                   const held = holderMap.get(c.id) ?? []
                   return (
-                    <div key={c.id} className={`sug-champ cost-${c.cost}`} title={c.name}>
+                    <div
+                      key={c.id}
+                      className={`sug-champ cost-${c.cost}`}
+                      title={`${c.name} · ${ROLE_LABEL[c.role ?? 'fighter']}`}
+                    >
                       {icon ? (
                         <img src={icon} alt={c.name} draggable={false} />
                       ) : (
@@ -191,6 +196,11 @@ function HelperPanel({ lockedIds, onApply }: HelperPanelProps): React.JSX.Elemen
                 })}
               </div>
 
+              <div className="role-row">
+                {ROLE_LABEL.tank} ×{s.roles.tank} · {ROLE_LABEL.fighter} ×{s.roles.fighter} ·{' '}
+                {ROLE_LABEL.ranged} ×{s.roles.ranged}
+              </div>
+
               <div className="trait-chips">
                 {s.traits.map((t) => {
                   const style = t.breakpoints.length === 1 ? 'tier-3' : `tier-${Math.min(t.tier, 4)}`
@@ -202,6 +212,14 @@ function HelperPanel({ lockedIds, onApply }: HelperPanelProps): React.JSX.Elemen
                   )
                 })}
               </div>
+
+              {s.metaMatches.map((m) => (
+                <div key={m.name} className="meta-match">
+                  ≈ {m.tier ? `[${m.tier}] ` : ''}
+                  {m.name} ({m.present}/{m.total}
+                  {!m.carryPresent && ', carry absent'})
+                </div>
+              ))}
 
               <button className="apply-btn" onClick={() => onApply(s)}>
                 Placer sur le plateau
