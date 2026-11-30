@@ -1,16 +1,25 @@
 import { useMemo, useState } from 'react'
 import Board from './components/Board'
 import ChampionList from './components/ChampionList'
+import HelperPanel from './components/HelperPanel'
 import ItemList from './components/ItemList'
 import TraitPanel from './components/TraitPanel'
 import type { DragPayload } from './lib/dnd'
-import { addItemToUnit } from './lib/items'
+import { addItemToUnit, items } from './lib/items'
+import type { Suggestion } from './lib/suggest'
 import type { PlacedUnit } from './lib/types'
+import { layoutTeam } from './lib/layout'
+
+const emblemItemByTrait = new Map(
+  items.filter((i) => i.kind === 'emblem' && i.trait).map((i) => [i.trait as string, i.id])
+)
+
+type Tab = 'champions' | 'items' | 'helper'
 
 function App(): React.JSX.Element {
   // clé de la case ("board-0-3", "bench-2"...) -> unité posée (champion + objets)
   const [placements, setPlacements] = useState<Record<string, PlacedUnit>>({})
-  const [tab, setTab] = useState<'champions' | 'items'>('champions')
+  const [tab, setTab] = useState<Tab>('champions')
 
   // Nombre d'exemplaires posés de chaque champion (plateau + banc)
   const placedCounts = useMemo(() => {
@@ -21,13 +30,17 @@ function App(): React.JSX.Element {
     return counts
   }, [placements])
 
+  // Champions présents sur le plateau, transmis au helper
+  const lockedIds = useMemo(
+    () => [...new Set(Object.values(placements).map((u) => u.championId))],
+    [placements]
+  )
+
   const handleDrop = (targetKey: string, payload: DragPayload): void => {
     setPlacements((prev) => {
       const next = { ...prev }
 
       switch (payload.from) {
-        // Champion depuis la liste : nouvel exemplaire (si la case est occupée,
-        // le champion est remplacé et garde les objets de la case)
         case 'list': {
           next[targetKey] = {
             championId: payload.championId,
@@ -36,7 +49,6 @@ function App(): React.JSX.Element {
           return next
         }
 
-        // Champion déjà posé : déplacement ou échange (les objets suivent)
         case 'slot': {
           if (payload.slotKey === targetKey) return prev
           const moving = prev[payload.slotKey]
@@ -48,7 +60,6 @@ function App(): React.JSX.Element {
           return next
         }
 
-        // Objet depuis la liste : doit être déposé sur une unité
         case 'item-list': {
           const unit = prev[targetKey]
           if (!unit) return prev
@@ -58,7 +69,6 @@ function App(): React.JSX.Element {
           return next
         }
 
-        // Objet pris sur une unité et donné à une autre
         case 'unit-item': {
           if (payload.slotKey === targetKey) return prev
           const source = prev[payload.slotKey]
@@ -94,6 +104,29 @@ function App(): React.JSX.Element {
     })
   }
 
+  // Remplace le plateau par la composition suggérée, déjà placée et équipée
+  const handleApplySuggestion = (suggestion: Suggestion): void => {
+    // Emblèmes à équiper : champion -> liste d'objets
+    const itemsByChampion = new Map<string, string[]>()
+    for (const holder of suggestion.emblemHolders) {
+      const itemId = emblemItemByTrait.get(holder.trait)
+      if (!itemId) continue
+      itemsByChampion.set(holder.championId, [
+        ...(itemsByChampion.get(holder.championId) ?? []),
+        itemId
+      ])
+    }
+
+    // Position de chaque champion sur le plateau
+    const layout = layoutTeam(suggestion.champions)
+
+    const next: Record<string, PlacedUnit> = {}
+    for (const [slot, championId] of Object.entries(layout)) {
+      next[slot] = { championId, items: itemsByChampion.get(championId) ?? [] }
+    }
+    setPlacements(next)
+  }
+
   return (
     <main className="app">
       <TraitPanel placements={placements} />
@@ -109,14 +142,14 @@ function App(): React.JSX.Element {
 
       <div className="right-column">
         <div className="tabs">
-          <button
-            className={tab === 'champions' ? 'active' : ''}
-            onClick={() => setTab('champions')}
-          >
+          <button className={tab === 'champions' ? 'active' : ''} onClick={() => setTab('champions')}>
             Champions
           </button>
           <button className={tab === 'items' ? 'active' : ''} onClick={() => setTab('items')}>
             Objets
+          </button>
+          <button className={tab === 'helper' ? 'active' : ''} onClick={() => setTab('helper')}>
+            Helper
           </button>
         </div>
         <div className="tab-content">
@@ -125,6 +158,9 @@ function App(): React.JSX.Element {
           </div>
           <div className="tab-pane" hidden={tab !== 'items'}>
             <ItemList onRemoveItem={handleRemoveItem} />
+          </div>
+          <div className="tab-pane" hidden={tab !== 'helper'}>
+            <HelperPanel lockedIds={lockedIds} onApply={handleApplySuggestion} />
           </div>
         </div>
       </div>

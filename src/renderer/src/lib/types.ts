@@ -1,8 +1,11 @@
+export type Role = 'tank' | 'fighter' | 'ranged'
+
 export interface Champion {
   id: string
   name: string
   cost: number
   traits: string[]
+  role?: Role
 }
 
 export interface Trait {

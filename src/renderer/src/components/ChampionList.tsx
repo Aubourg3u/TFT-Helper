@@ -3,6 +3,7 @@ import '../assets/champion-list.css'
 import { data, iconFor } from '../lib/champions'
 import { DND_TYPE, getPayload, setPayload, type DragPayload } from '../lib/dnd'
 import type { Champion } from '../lib/types'
+import { ROLE_LABEL } from '../lib/roles'
 
 interface ChampionListProps {
   placedCounts: Record<string, number>
@@ -76,7 +77,9 @@ function ChampionList({ placedCounts, onRemove }: ChampionListProps): React.JSX.
                   )}
                   <div className="champion-info">
                     <span className="champion-name">{c.name}</span>
-                    <span className="champion-traits">{c.traits.join(' · ')}</span>
+                    <span className="champion-traits">
+                      {ROLE_LABEL[c.role ?? 'fighter']} · {c.traits.join(' · ')}
+                    </span>
                   </div>
                   {count > 0 && <span className="count-badge">×{count}</span>}
                 </div>
